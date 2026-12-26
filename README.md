@@ -1,9 +1,9 @@
 # 3 A.M. IDEA BAKERY — Draw Your AI's Shopfront
 
-![make.fun](https://make.fun/badge/u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b.svg)
-![entry](https://make.fun/badge/u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b/GeMseN-Test/ai-shopfront-20261226.svg)
-![rank](https://make.fun/badge/u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b/GeMseN-Test/ai-shopfront-20261226/rank.svg)
-![reward](https://make.fun/badge/u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b/GeMseN-Test/ai-shopfront-20261226/reward.svg)
+[![make.fun](https://make.fun/badge/u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b.svg)](https://make.fun/bounty/u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b)
+[![entry](https://make.fun/badge/u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b/GeMseN-Test/ai-shopfront-20261226.svg)](https://make.fun/bounty/u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b)
+[![rank](https://make.fun/badge/u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b/GeMseN-Test/ai-shopfront-20261226/rank.svg)](https://make.fun/bounty/u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b/leaderboard)
+[![reward](https://make.fun/badge/u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b/GeMseN-Test/ai-shopfront-20261226/reward.svg)](https://make.fun/bounty/u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b/leaderboard)
 
 Bounty: https://make.fun/bounty/u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b
 
